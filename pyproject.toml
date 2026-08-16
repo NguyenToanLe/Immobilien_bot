@@ -1,0 +1,19 @@
+[project]
+name = "house-bewerbung"
+version = "0.1.0"
+description = "Telegram bot to automate German apartment application (Bewerbung) letters"
+readme = "README.md"
+authors = [
+    { name = "Toan Le", email = "ga92nuw@tum.de" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jinja2>=3.1.6",
+    "playwright>=1.62.0",
+    "python-dotenv>=1.2.3",
+    "python-telegram-bot>=22.8",
+    "reportlab>=5.0.0",
+]
+
+[tool.uv]
+package = false

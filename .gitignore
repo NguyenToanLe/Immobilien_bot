@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets / local env
+.env
+
+# Personal application documents (do not publish)
+raw_documents/
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+~$*.docx
+Thumbs.db
+.DS_Store
